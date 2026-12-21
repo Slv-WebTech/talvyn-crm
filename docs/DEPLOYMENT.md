@@ -4,7 +4,7 @@
 Not deployed. Local development only.
 
 ## Local Environment
-- Node v24.13.0+, pnpm 10+
+- Node v24.24.0+ (pinned in `.nvmrc`; 22.24.0+ and 26.15.1+ also allowed), pnpm 10+
 - PostgreSQL 17, local instance on `localhost:5432`, database `crm_db`
 - `server/.env` — see `server/.env.example` for required keys (`DATABASE_URL` and `JWT_SECRET` are required; also `JWT_EXPIRES_IN`, `PORT`, `CLIENT_URL`, `ALLOW_REGISTRATION`, `TRUST_PROXY` (set to the proxy hop count when behind a reverse proxy), `NODE_ENV`)
 - `pnpm install` at the repo root, then `pnpm dev` runs client (`:5173`) and server (`:5000`) together

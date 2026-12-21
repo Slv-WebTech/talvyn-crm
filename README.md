@@ -12,7 +12,7 @@
 
 A role-based sales CRM: convert leads in one click, run your pipeline on a drag-and-drop board, and keep every follow-up, task and change on the record.
 
-![Node](https://img.shields.io/badge/node-%E2%89%A520-5fa04e?logo=nodedotjs&logoColor=white)
+![Node](https://img.shields.io/badge/node-%E2%89%A524.24-5fa04e?logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=black)
 ![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791?logo=postgresql&logoColor=white)
@@ -74,7 +74,7 @@ docs/     Architecture, API reference, decisions, testing, QA report, brand asse
 
 ## Quick start
 
-Requirements: Node.js 20+, pnpm 10+, a local PostgreSQL.
+Requirements: Node.js 24.24.0+ (or 22.24.0+ / 26.15.1+; older releases have known security holes), pnpm 10+, a local PostgreSQL.
 
 ```bash
 pnpm install

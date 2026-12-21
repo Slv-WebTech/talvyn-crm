@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21 Security updates
+- `pnpm audit`: 41 advisories (3 critical, 19 high, 18 moderate, 1 low) down to 0. Bumped `axios`, `react-router-dom`, `vite`, `express`, `express-rate-limit`, `morgan`, `zod`, `concurrently` and transitive packages (all within the same major).
+- `pnpm-workspace.yaml` overrides `deepmerge-ts` (to 8.x) and `effect` under `@prisma/config`, because Prisma 6 pins vulnerable versions.
+- Node floor raised for the December 2026 security releases: `engines`, `.nvmrc` (24.24.0) and CI (was Node 22).
+
 ## 2026-11 PR: docs, branding and repo config
 - New README, original logo/banner/favicon/social-preview assets (`docs/assets/`), Open Graph/meta tags in `client/index.html`, `.github/` (PR/issue templates, CI workflow), stricter `.gitignore`.
 - Notifications (bell + computed reminders), audit logs page, call-logs API, QA remediation (accessibility, mobile tables, last-admin guard, password policy, `TRUST_PROXY`, kanban stage select). Open items: `QA-REPORT.md`.

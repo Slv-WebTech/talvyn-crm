@@ -54,6 +54,6 @@ Ask the user what to build next. Candidates from `FUTURE_FEATURES.md`: report ex
 - Build client: `pnpm --filter client build`
 
 ## Environment Requirements
-- Node v24.13.0+, pnpm 10+
+- Node v24.24.0+ (pinned in `.nvmrc`), pnpm 10+
 - PostgreSQL 17 running locally on `:5432`, database `crm_db` (already created and migrated)
 - `server/.env` populated with a real `DATABASE_URL`

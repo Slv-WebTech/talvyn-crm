@@ -1,3 +1,7 @@
 packages:
   - 'client'
   - 'server'
+overrides:
+  # Prisma 6 pins vulnerable versions of these two; see docs/TECHNICAL_DEBT.md
+  '@prisma/config>deepmerge-ts': '^8.0.3'
+  '@prisma/config>effect': '^3.22.1'

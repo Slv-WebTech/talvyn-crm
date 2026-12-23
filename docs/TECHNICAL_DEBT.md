@@ -1,5 +1,7 @@
 # Technical Debt
 
+- **Prisma dependency overrides (2026-12-21)**: `pnpm-workspace.yaml` forces `deepmerge-ts` 8.x and `effect` 3.22.x under `@prisma/config`, which pins vulnerable versions in Prisma 6.19.3 (the last 6.x). `deepmerge-ts` 8 is a major above what Prisma declares. Remove the overrides when Prisma is upgraded past them.
+
 Confirmed items, as of the Core MVP build (2026-08-14) — logged honestly, not hidden.
 
 - **Update (review follow-up)**: convert-lead race now guarded by a conditional `updateMany`; auth rate limiting, helmet and startup env validation added; a basic automated test suite exists. Remaining: JWT in `localStorage`, DB-backed integration tests, kanban 100-row cap, no call-log UI, `FOLLOWUP_UPCOMING`/`TASK_OVERDUE` notifications have no scheduler, register still reveals whether an email exists (409).
